@@ -1,0 +1,1 @@
+[URGENT|id=ANN-1|publishAt=2026-12-03T16:17:00Z|expiresAt=2026-12-04T16:18:00Z|target=ALL] New Version Released: Please download latest version to use Telegram Bot
