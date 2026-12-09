@@ -1,1 +1,1 @@
-{"requestId":"bf98269b-bedf-4536-85b2-7ca829b75716","licenseId":"10","machineId":"QKNG-VJEX-W2XW-R1TW","scope":"APP_PASSWORD","issuedAt":"2026-12-09T05:07:52.633829Z","expiresAt":"2026-12-10T05:07:52.633829Z","codeVerifier":"pbkdf2:100000:u0GKLr3Nza1qhexNN9ktRg==:CT7+fyNyoXLG4WhXfMkpNE9kaWjXZFtPsIV5bdGeiJk=","keyId":"recovery-ed25519-v2","autoReset":true,"signature":"8J0dDYOrZhwBGXlIVy2N0sydGXKrCE1l4tzPjMVV9YON2n/uylqiEtrvxU2ympLhI95ymX5KYWKJA92cs/y5AA=="}
+{"status":"SUPERSEDED","requestId":"bf98269b-bedf-4536-85b2-7ca829b75716"}
