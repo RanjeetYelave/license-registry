@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "configVersion": 1,
+  "updatedAt": "2026-12-09T09:00:00Z",
+  "settings": {
+    "polling.intervalHours": 24
+  }
+}
