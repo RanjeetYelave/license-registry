@@ -1,17 +1,6 @@
 {
   "machineId" : "QKNG-VJEX-W2XW-R1TW",
   "schemaVersion" : 2,
-  "revision" : 1796314779000,
-  "generatedAt" : "2026-12-03T16:19:39Z",
-  "messages" : [ {
-    "messageId" : "MSG-1",
-    "title" : "Test Announcement",
-    "body" : "Test - Hi",
-    "priority" : "NORMAL",
-    "createdAt" : "2026-12-03T16:19:39Z",
-    "publishAt" : "2026-12-03T16:19:39Z",
-    "schemaVersion" : 2,
-    "signature" : "mTivCaAUl+RxRLeE3+RzTAIr8jYA+qLvYptjbxa+EMhT3jdtyM2renQ32qi+GFb6CXA/B9c1bYZ+t6wOUjJdAw==",
-    "read" : false
-  } ]
+  "revision" : 0,
+  "messages" : [ ]
 }
