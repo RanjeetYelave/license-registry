@@ -1,8 +1,8 @@
 {
   "schemaVersion" : 1,
-  "configVersion" : 4,
-  "updatedAt" : "2026-12-09T12:22:57Z",
+  "configVersion" : 5,
+  "updatedAt" : "2026-12-09T13:18:49Z",
   "settings" : {
-    "polling.intervalHours" : 24
+    "polling.intervalHours" : 10
   }
 }
